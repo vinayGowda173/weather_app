@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+        body{
+            /* background-color: black; */
+            background-image: url('https://i.pinimg.com/474x/3b/de/41/3bde4128d10fb1fec97276798f5950b9.jpg');
+            color: black;
+            margin: 30px;
+            text-align: center;
+        }
+        .card{
+            margin-left: 32% ;
+            width: 30%;
+            padding: 30px;
+            background-image: url('https://i.pinimg.com/736x/5f/fa/55/5ffa559ef4ab410a3acfecab806fe481.jpg');
+            display: block;
+            border-color: black;
+            color:red;
+            border-radius: 20px;
+        }
+        button{
+            height: 30px;
+            width: 80px;
+        }
+        #city{
+            height: 40px;
+            width: 30%;
+            background-color: bisque;
+            font-weight: bolder;
+
+        }
+        button:hover{
+            background-color:rgb(122, 167, 122);
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: rgb(70, 25, 141);">WEATHER APP</h1>
+    <div>
+        <input type="text" placeholder="enter the city" id="city" />
+        <br><br>
+        <button id="search">Search</button>
+    </div>
+    <h2>WEATHER INFO</h2>
+    <div class="card">
+        <label >temp in celcius:</label><input id="temp" type="text"/><br><br>
+        <label >wind_kph :</label><input id="mt" type="text"/><br><br>
+        <label >pressure_mb :</label><input id="xt"type="text"/><br><br>
+        <label >Humidity :</label><input id="ft" type="text"/>
+    </div>
+<script src="script1.js"></script>
+</body>
+</html>
